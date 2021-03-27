@@ -5,6 +5,10 @@ import { Button } from '@material-ui/core'
 import { db } from './firebase_config'
 import firebase from 'firebase'
 import TodoListItem from './Todo'
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 function App() {
 	const [todos, setTodos] = useState([])
@@ -47,7 +51,6 @@ function App() {
 					justifyContent: 'center',
 					alignItems: 'center',
 					width: '100%',
-					marginTop: '100px',
 				}}
 			>
 				<h1>Engr. Muhammad Bilal Todos App 🔥</h1>
@@ -74,4 +77,4 @@ function App() {
 	)
 }
 
-export default App
+export default App;
